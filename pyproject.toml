@@ -1,0 +1,10 @@
+[project]
+name = "Fastapi tutorial"
+version = "0.1.0"
+description = "simple todo endpoint"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.118.0",
+    "uvicorn>=0.37.0",
+]
